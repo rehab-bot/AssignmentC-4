@@ -40,56 +40,74 @@
             //}
 
             #endregion
-            int number1, number2, number3;
+            #region EX03
+            //int number1, number2, number3;
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number#1 : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number1);
+            //} while (!isparsed);
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number#2 : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number2);
+            //} while (!isparsed);
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number#3 : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number3);
+            //} while (!isparsed);
+            //if (number1 >= number2 && number1 >= number3 && number2 >= number3)
+            //{
+            //    Console.WriteLine($" max element ={number1}");
+            //    Console.WriteLine($" min element ={number3}");
+
+            //}
+            //else if (number1 >= number2 && number1 >= number3 && number3 >= number2)
+            //{
+            //    Console.WriteLine($" max element ={number1}");
+            //    Console.WriteLine($" min element ={number2}");
+            //}
+            //else if (number2 >= number1 && number2 >= number3 && number1 >= number3)
+            //{
+            //    Console.WriteLine($" max element ={number2}");
+            //    Console.WriteLine($" min element ={number1}");
+            //}
+            //else if (number2 >= number1 && number2 >= number3 && number3 >= number1)
+            //{
+            //    Console.WriteLine($" max element ={number2}");
+            //    Console.WriteLine($" min element ={number1}");
+            //}
+            //else if (number3 >= number1 && number3 >= number2 && number2 >= number1)
+            //{
+            //    Console.WriteLine($" max element ={number3}");
+            //    Console.WriteLine($" min element ={number1}");
+            //}
+            //else if (number3 >= number1 && number3 >= number2 && number1 >= number2)
+            //{
+            //    Console.WriteLine($" max element ={number3}");
+            //    Console.WriteLine($" min element ={number2}");
+            //}
+
+            #endregion
+            int number;
             bool isparsed;
             do
             {
-                Console.WriteLine("Please Enter the number#1 : ");
-                isparsed = int.TryParse(Console.ReadLine(), out number1);
+                Console.WriteLine("Please Enter the number : ");
+                isparsed = int.TryParse(Console.ReadLine(), out number);
             } while (!isparsed);
-            do
+            if (number % 2== 0)
             {
-                Console.WriteLine("Please Enter the number#2 : ");
-                isparsed = int.TryParse(Console.ReadLine(), out number2);
-            } while (!isparsed);
-            do
-            {
-                Console.WriteLine("Please Enter the number#3 : ");
-                isparsed = int.TryParse(Console.ReadLine(), out number3);
-            } while (!isparsed);
-            if (number1 >= number2 && number1 >= number3 && number2 >= number3)
-            {
-                Console.WriteLine($" max element ={number1}");
-                Console.WriteLine($" min element ={number3}");
-
+                Console.WriteLine("the number is even");
             }
-            else if (number1 >= number2 && number1 >= number3 && number3 >= number2)
+            else
             {
-                Console.WriteLine($" max element ={number1}");
-                Console.WriteLine($" min element ={number2}");
-            }
-            else if (number2 >= number1 && number2 >= number3 && number1 >= number3)
-            {
-                Console.WriteLine($" max element ={number2}");
-                Console.WriteLine($" min element ={number1}");
-            }
-            else if (number2 >= number1 && number2 >= number3 && number3 >= number1)
-            {
-                Console.WriteLine($" max element ={number2}");
-                Console.WriteLine($" min element ={number1}");
-            }
-            else if (number3 >= number1 && number3 >= number2 && number2 >= number1)
-            {
-                Console.WriteLine($" max element ={number3}");
-                Console.WriteLine($" min element ={number1}");
-            }
-            else if (number3 >= number1 && number3 >= number2 && number1 >= number2)
-            {
-                Console.WriteLine($" max element ={number3}");
-                Console.WriteLine($" min element ={number2}");
+                Console.WriteLine("the number is odd");
             }
 
         }
 
-        }
+    }
 }
