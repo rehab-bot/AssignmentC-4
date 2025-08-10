@@ -110,33 +110,33 @@
 
             #endregion
             #region EX05
-            char character;
-            bool isparsed;
-            do
-            {
-                Console.WriteLine("Please Enter the number : ");
-                isparsed = char.TryParse(Console.ReadLine(), out character);
-            } while (!isparsed);
+            //char character;
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number : ");
+            //    isparsed = char.TryParse(Console.ReadLine(), out character);
+            //} while (!isparsed);
 
-            switch (character)
-            {
-                case 'a':
-                case 'e':
-                case 'i':
-                case 'o':
-                case 'u':
-                case 'A':
-                case 'E':
-                case 'I':
-                case 'O':
-                case 'U':
+            //switch (character)
+            //{
+            //    case 'a':
+            //    case 'e':
+            //    case 'i':
+            //    case 'o':
+            //    case 'u':
+            //    case 'A':
+            //    case 'E':
+            //    case 'I':
+            //    case 'O':
+            //    case 'U':
 
-                    Console.WriteLine("The character is a vowel.");
-                    break;
-                default:
-                    Console.WriteLine("The character is a consonant.");
-                    break;
-            }
+            //        Console.WriteLine("The character is a vowel.");
+            //        break;
+            //    default:
+            //        Console.WriteLine("The character is a consonant.");
+            //        break;
+            //}
             #endregion
             #region EX06
             //int number;
@@ -276,7 +276,51 @@
             //        }
             //}   
             #endregion
+            int number1, number2;
+            char operation;
+            char continueCalculation;
+            do
+            {
+                Console.WriteLine("Enter first number:");
+                number1 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Enter second number:");
+                number2 = int.Parse(Console.ReadLine());
+                Console.WriteLine("Enter operation (+, -, *, /):");
+                operation = char.Parse(Console.ReadLine());
+                switch (operation)
+                {
+                    case '+':
+                        Console.WriteLine($"The result is: {number1 + number2}");
+                        break;
+                    case '-':
+                        Console.WriteLine($"The result is: {number1 - number2}");
+                        break;
+                    case '*':
+                        Console.WriteLine($"The result is: {number1 * number2}");
+                        break;
+                    case '/':
+                        if (number2 != 0)
+                        {
+                            Console.WriteLine($"The result is: {number1 / number2}");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Cannot divide by zero.");
+                        }
+                        break;
+                    default:
+                        Console.WriteLine("Invalid operation.");
+                        break;
+
+                }
+                Console.WriteLine("continue y/n");
+                continueCalculation = char.Parse(Console.ReadLine());
+
+
+            } while (continueCalculation == 'y' || continueCalculation == 'Y'); ;
+
         }
+
     }
 
     }
