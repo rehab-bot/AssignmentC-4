@@ -91,6 +91,25 @@
             //}
 
             #endregion
+            #region EX04
+            //int number;
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number);
+            //} while (!isparsed);
+            //if (number % 2 == 0)
+            //{
+            //    Console.WriteLine("the number is even");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("the number is odd");
+            //}
+
+            #endregion
+            #region EX06
             int number;
             bool isparsed;
             do
@@ -98,16 +117,15 @@
                 Console.WriteLine("Please Enter the number : ");
                 isparsed = int.TryParse(Console.ReadLine(), out number);
             } while (!isparsed);
-            if (number % 2== 0)
+            for (int i = 1; i <= number; i++)
             {
-                Console.WriteLine("the number is even");
-            }
-            else
-            {
-                Console.WriteLine("the number is odd");
+
+                Console.Write($" {i}");
             }
 
+            #endregion
+        }
         }
 
     }
-}
+
