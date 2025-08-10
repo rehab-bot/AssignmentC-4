@@ -109,6 +109,35 @@
             //}
 
             #endregion
+            #region EX05
+            //char character;
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number : ");
+            //    isparsed = char.TryParse(Console.ReadLine(), out character);
+            //} while (!isparsed);
+
+            //switch(character)
+            //{
+            //    case 'a':
+            //    case 'e':
+            //    case 'i':
+            //    case 'o':
+            //    case 'u':
+            //    case 'A':
+            //    case 'E':
+            //    case 'I':
+            //    case 'O':
+            //    case 'U':
+
+            //        Console.WriteLine("The character is a vowel.");
+            //        break;
+            //    default:
+            //        Console.WriteLine("The character is a consonant.");
+            //        break;
+            //} 
+            #endregion
             #region EX06
             //int number;
             //bool isparsed;
@@ -182,33 +211,69 @@
 
 
             #endregion
-            int[] arr = new int[5];
+            #region EX10
+            //   int[] arr = new int[5];
 
-         for (int i = 0; i < arr.Length; i++)
+            //for (int i = 0; i < arr.Length; i++)
+            //   {
+            //       bool isparsed;
+            //       do
+            //       {
+            //           Console.WriteLine($"Please Enter the number#{i + 1} : ");
+            //           isparsed = int.TryParse(Console.ReadLine(), out arr[i]);
+
+            //       } while (!isparsed);
+            //   }
+            //       int sum = 0;
+            //   double average;
+            //   for (int i = 0; i < arr.Length; i++)
+            //   {
+            //     sum += arr[i];
+            //   }
+            //  double percentage = (sum / 500.0) * 100;
+            //   average = (double)sum / arr.Length;
+            //   Console.WriteLine($"The sum of the array is: {sum}");
+            //   Console.WriteLine($"The average of the array is: {average}");
+            //   Console.WriteLine($"the percentage = {percentage}%");
+
+            #endregion
+          
+            int number;
+            bool isparsed;
+            do
             {
-                bool isparsed;
-                do
-                {
-                    Console.WriteLine($"Please Enter the number#{i + 1} : ");
-                    isparsed = int.TryParse(Console.ReadLine(), out arr[i]);
+                Console.WriteLine("Please Enter the number : ");
+                isparsed = int.TryParse(Console.ReadLine(), out number);
+            } while (!isparsed);
+
+            switch (number)
+            {
+                case 1:
               
-                } while (!isparsed);
-            }
-                int sum = 0;
-            double average;
-            for (int i = 0; i < arr.Length; i++)
-            {
-              sum += arr[i];
-            }
-           double percentage = (sum / 500.0) * 100;
-            average = (double)sum / arr.Length;
-            Console.WriteLine($"The sum of the array is: {sum}");
-            Console.WriteLine($"The average of the array is: {average}");
-            Console.WriteLine($"the percentage = {percentage}%");
+                case 3:
+                case 4:
+                case 5:
+                case 6:
+                case 7:
 
-
-
-
+                    Console.WriteLine("Days in Month: 31");
+                break;
+                    case 8:
+                    case 9:
+                    case 10:
+                    case 11:
+                    case 12:
+                        Console.WriteLine("Days in Month: 30");
+                        break;
+                    case 2:
+                    
+                    Console.WriteLine("Days in Month: 28");
+                    break;
+                    default:
+                    {
+                        Console.WriteLine("Invalid month number. Please enter a number between 1 and 12.");
+                        break;
+                    }     }  
         }
     }
 
