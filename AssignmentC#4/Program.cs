@@ -124,9 +124,20 @@
             //}
 
             #endregion
-
-
             #region EX07
+            //int number;
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number);
+            //} while (!isparsed);
+            //for (int i = 1; i <= 12; i++)
+            //{
+            //    Console.WriteLine(number * i);
+
+            //}
+            #endregion
             int number;
             bool isparsed;
             do
@@ -134,13 +145,19 @@
                 Console.WriteLine("Please Enter the number : ");
                 isparsed = int.TryParse(Console.ReadLine(), out number);
             } while (!isparsed);
-            for (int i = 1; i <= 12; i++)
+            for (int i = 1; i <= number; i++)
             {
-                Console.WriteLine(number * i);
+                if (i % 2 == 0)
+                {
+                    Console.Write($" {i} ");
+                }
+                else
+                {
+                    continue;
+                }
 
-            }
-            #endregion
 
+            }  
         }
     }
 
