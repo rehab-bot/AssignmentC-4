@@ -159,27 +159,52 @@
 
             //}   
             #endregion
-            int number1 , number2;
-            bool isparsed;
-            int Result = 1;
-            do
-            {
-                Console.WriteLine("Please Enter the number#1 : ");
-                isparsed = int.TryParse(Console.ReadLine(), out number1);
-            } while (!isparsed);
-            do
-            {
-                Console.WriteLine("Please Enter the number#2 : ");
-                isparsed = int.TryParse(Console.ReadLine(), out number2);
-            } while (!isparsed);
+            #region EX09
+            //int number1 , number2;
+            //bool isparsed;
+            //int Result = 1;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number#1 : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number1);
+            //} while (!isparsed);
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number#2 : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number2);
+            //} while (!isparsed);
 
-            for (int i = 1; i <= number2; i++)
+            //for (int i = 1; i <= number2; i++)
+            //{
+            //    Result *= number1;
+            //}
+            //Console.WriteLine(Result);
+
+
+            #endregion
+            int[] arr = new int[5];
+
+         for (int i = 0; i < arr.Length; i++)
             {
-                Result *= number1;
+                bool isparsed;
+                do
+                {
+                    Console.WriteLine($"Please Enter the number#{i + 1} : ");
+                    isparsed = int.TryParse(Console.ReadLine(), out arr[i]);
+              
+                } while (!isparsed);
             }
-            Console.WriteLine(Result);
-
-
+                int sum = 0;
+            double average;
+            for (int i = 0; i < arr.Length; i++)
+            {
+              sum += arr[i];
+            }
+           double percentage = (sum / 500.0) * 100;
+            average = (double)sum / arr.Length;
+            Console.WriteLine($"The sum of the array is: {sum}");
+            Console.WriteLine($"The average of the array is: {average}");
+            Console.WriteLine($"the percentage = {percentage}%");
 
 
 
