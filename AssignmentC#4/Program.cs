@@ -276,52 +276,63 @@
             //        }
             //}   
             #endregion
-            int number1, number2;
-            char operation;
-            char continueCalculation;
-            do
-            {
-                Console.WriteLine("Enter first number:");
-                number1 = int.Parse(Console.ReadLine());
-                Console.WriteLine("Enter second number:");
-                number2 = int.Parse(Console.ReadLine());
-                Console.WriteLine("Enter operation (+, -, *, /):");
-                operation = char.Parse(Console.ReadLine());
-                switch (operation)
+            #region EX12
+            //int number1, number2;
+            //char operation;
+            //char continueCalculation;
+            //do
+            //{
+            //    Console.WriteLine("Enter first number:");
+            //    number1 = int.Parse(Console.ReadLine());
+            //    Console.WriteLine("Enter second number:");
+            //    number2 = int.Parse(Console.ReadLine());
+            //    Console.WriteLine("Enter operation (+, -, *, /):");
+            //    operation = char.Parse(Console.ReadLine());
+            //    switch (operation)
+            //    {
+            //        case '+':
+            //            Console.WriteLine($"The result is: {number1 + number2}");
+            //            break;
+            //        case '-':
+            //            Console.WriteLine($"The result is: {number1 - number2}");
+            //            break;
+            //        case '*':
+            //            Console.WriteLine($"The result is: {number1 * number2}");
+            //            break;
+            //        case '/':
+            //            if (number2 != 0)
+            //            {
+            //                Console.WriteLine($"The result is: {number1 / number2}");
+            //            }
+            //            else
+            //            {
+            //                Console.WriteLine("Cannot divide by zero.");
+            //            }
+            //            break;
+            //        default:
+            //            Console.WriteLine("Invalid operation.");
+            //            break;
+
+            //    }
+            //    Console.WriteLine("continue y/n");
+            //    continueCalculation = char.Parse(Console.ReadLine());
+
+
+            //} while (continueCalculation == 'y' || continueCalculation == 'Y'); ;
+
+            #endregion
+            Console.WriteLine("Please Enter String of Characters: ");
+            string s= Console.ReadLine();
+                string reversed = "";
+                for (int i = s.Length - 1; i >= 0; i--)
                 {
-                    case '+':
-                        Console.WriteLine($"The result is: {number1 + number2}");
-                        break;
-                    case '-':
-                        Console.WriteLine($"The result is: {number1 - number2}");
-                        break;
-                    case '*':
-                        Console.WriteLine($"The result is: {number1 * number2}");
-                        break;
-                    case '/':
-                        if (number2 != 0)
-                        {
-                            Console.WriteLine($"The result is: {number1 / number2}");
-                        }
-                        else
-                        {
-                            Console.WriteLine("Cannot divide by zero.");
-                        }
-                        break;
-                    default:
-                        Console.WriteLine("Invalid operation.");
-                        break;
-
+                    reversed += s[i];
                 }
-                Console.WriteLine("continue y/n");
-                continueCalculation = char.Parse(Console.ReadLine());
 
-
-            } while (continueCalculation == 'y' || continueCalculation == 'Y'); ;
-
+                Console.WriteLine($"Reversed string: { reversed}");
+            }
         }
 
-    }
 
     }
 
