@@ -1,4 +1,6 @@
-﻿namespace AssignmentC_4
+﻿using System.Reflection.Metadata;
+
+namespace AssignmentC_4
 {
     internal class Program
     {
@@ -321,18 +323,45 @@
             //} while (continueCalculation == 'y' || continueCalculation == 'Y'); ;
 
             #endregion
-            Console.WriteLine("Please Enter String of Characters: ");
-            string s= Console.ReadLine();
-                string reversed = "";
-                for (int i = s.Length - 1; i >= 0; i--)
-                {
-                    reversed += s[i];
-                }
+            #region EX13
+            //    Console.WriteLine("Please Enter String of Characters: ");
+            //    string s= Console.ReadLine();
+            //        string reversed = "";
+            //        for (int i = s.Length - 1; i >= 0; i--)
+            //        {
+            //            reversed += s[i];
+            //        }
 
-                Console.WriteLine($"Reversed string: { reversed}");
+            //        Console.WriteLine($"Reversed string: { reversed}");
+
+
+            #endregion
+
+            #region EX14
+            int number, minder, divider, reversed = 0;
+            bool isparsed;
+            do
+            {
+                Console.WriteLine("Please Enter the number : ");
+                isparsed = int.TryParse(Console.ReadLine(), out number);
+            } while (!isparsed);
+            int i = 0;
+            while (number != 0)
+            {
+
+                minder = number % 10;
+                divider = number / 10;
+
+                reversed = minder + (reversed * 10);
+                number = divider;
+                i++;
             }
+
+            //  Console.WriteLine($"Reversed integer: {reversed}"); 
+            #endregion
+
+
         }
-
-
     }
+        }
 
