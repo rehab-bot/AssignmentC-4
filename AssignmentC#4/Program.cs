@@ -359,42 +359,59 @@ namespace AssignmentC_4
             //}
             //  Console.WriteLine($"Reversed integer: {reversed}"); 
             #endregion
-            int start, end;
+            #region EX15
+            //int start, end;
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the start number : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out start);
+            //} while (!isparsed);
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the end number : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out end);
+            //} while (!isparsed);
+            //for (int i = start; i <= end; i++)
+            //{
+            //  if (IsPrime(i))
+            //    {
+            //        Console.Write($" { i}");
+            //    }
+            //    else
+            //    {
+            //        continue;
+            //    }
+
+            //}
+            //static bool IsPrime(int number)
+            //{
+            //    if (number <= 1) return false;
+
+            //    for (int i = 2; i <= Math.Sqrt(number); i++)
+            //    {
+            //        if (number % i == 0)
+            //            return false;
+            //    }
+            //    return true;
+            //} 
+            #endregion
+            int number;
             bool isparsed;
             do
             {
-                Console.WriteLine("Please Enter the start number : ");
-                isparsed = int.TryParse(Console.ReadLine(), out start);
+                Console.WriteLine("Please Enter the number : ");
+                isparsed = int.TryParse(Console.ReadLine(), out number);
             } while (!isparsed);
-            do
+            int divider;
+            string binary = "";
+            while (number != 0)
             {
-                Console.WriteLine("Please Enter the end number : ");
-                isparsed = int.TryParse(Console.ReadLine(), out end);
-            } while (!isparsed);
-            for (int i = start; i <= end; i++)
-            {
-              if (IsPrime(i))
-                {
-                    Console.Write($" { i}");
-                }
-                else
-                {
-                    continue;
-                }
-
+                divider = number % 2;
+                binary = divider + binary;
+                number = number / 2;
             }
-            static bool IsPrime(int number)
-            {
-                if (number <= 1) return false;
-
-                for (int i = 2; i <= Math.Sqrt(number); i++)
-                {
-                    if (number % i == 0)
-                        return false;
-                }
-                return true;
-            }
-
+            Console.WriteLine($"Binary representation: {binary}");
             #region EX19
             //int max;
 
