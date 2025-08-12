@@ -1,5 +1,6 @@
 ﻿using System.Diagnostics.CodeAnalysis;
 using System.Reflection.Metadata;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace AssignmentC_4
 {
@@ -358,37 +359,75 @@ namespace AssignmentC_4
             //}
             //  Console.WriteLine($"Reversed integer: {reversed}"); 
             #endregion
-            int max;
-
+            int start, end;
             bool isparsed;
             do
             {
-                Console.WriteLine($"Please Enter the number : ");
-                isparsed = int.TryParse(Console.ReadLine(), out max);
+                Console.WriteLine("Please Enter the start number : ");
+                isparsed = int.TryParse(Console.ReadLine(), out start);
             } while (!isparsed);
-
-            int[,] arr = new int[max, max];
-           
-            for (int i = 0; i < arr.GetLength(0); i++)
+            do
             {
-                for (int j = 0; j < arr.GetLength(1); j++)
+                Console.WriteLine("Please Enter the end number : ");
+                isparsed = int.TryParse(Console.ReadLine(), out end);
+            } while (!isparsed);
+            for (int i = start; i <= end; i++)
+            {
+              if (IsPrime(i))
                 {
-                    bool isparsed2;
-                    do
-                    {
-                        Console.WriteLine($"Please Enter the number at position [{i},{j}] : ");
-                        isparsed2 = int.TryParse(Console.ReadLine(), out arr[i, j]);
-                    } while (!isparsed2);
+                    Console.Write($" { i}");
+                }
+                else
+                {
+                    continue;
                 }
 
             }
-            for (int i = 0; i < arr.GetLength(0); i++)
+            static bool IsPrime(int number)
             {
-                for (int j = 0; j < arr.GetLength(1); j++)
+                if (number <= 1) return false;
+
+                for (int i = 2; i <= Math.Sqrt(number); i++)
                 {
-                    Console.WriteLine(arr[i, j]);
+                    if (number % i == 0)
+                        return false;
                 }
+                return true;
             }
+
+            #region EX19
+            //int max;
+
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine($"Please Enter the number : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out max);
+            //} while (!isparsed);
+
+            //int[,] arr = new int[max, max];
+
+            //for (int i = 0; i < arr.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < arr.GetLength(1); j++)
+            //    {
+            //        bool isparsed2;
+            //        do
+            //        {
+            //            Console.WriteLine($"Please Enter the number at position [{i},{j}] : ");
+            //            isparsed2 = int.TryParse(Console.ReadLine(), out arr[i, j]);
+            //        } while (!isparsed2);
+            //    }
+
+            //}
+            //for (int i = 0; i < arr.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < arr.GetLength(1); j++)
+            //    {
+            //        Console.WriteLine(arr[i, j]);
+            //    }
+            //} 
+            #endregion
             #region EX20
             //int[] arr = new int[5];
             //int sum = 0;
