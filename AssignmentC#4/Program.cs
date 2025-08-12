@@ -358,22 +358,56 @@ namespace AssignmentC_4
             //}
             //  Console.WriteLine($"Reversed integer: {reversed}"); 
             #endregion
-            int[] arr = new int[5];
-            int sum = 0;
-            for (int i = 0; i < arr.Length; i++)
+            int max;
+
+            bool isparsed;
+            do
             {
-                bool isparsed;
-                do
+                Console.WriteLine($"Please Enter the number : ");
+                isparsed = int.TryParse(Console.ReadLine(), out max);
+            } while (!isparsed);
+
+            int[,] arr = new int[max, max];
+           
+            for (int i = 0; i < arr.GetLength(0); i++)
+            {
+                for (int j = 0; j < arr.GetLength(1); j++)
                 {
-                    Console.WriteLine($"Please Enter the number#{i + 1} : ");
-                    isparsed = int.TryParse(Console.ReadLine(), out arr[i]);
-                } while (!isparsed);
+                    bool isparsed2;
+                    do
+                    {
+                        Console.WriteLine($"Please Enter the number at position [{i},{j}] : ");
+                        isparsed2 = int.TryParse(Console.ReadLine(), out arr[i, j]);
+                    } while (!isparsed2);
+                }
+
             }
-            for (int i = 0; i < arr.Length; i++)
+            for (int i = 0; i < arr.GetLength(0); i++)
             {
-               sum+= arr[i];
+                for (int j = 0; j < arr.GetLength(1); j++)
+                {
+                    Console.WriteLine(arr[i, j]);
+                }
             }
-            Console.WriteLine($"sum of array : {sum}");
+            #region EX20
+            //int[] arr = new int[5];
+            //int sum = 0;
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    bool isparsed;
+            //    do
+            //    {
+            //        Console.WriteLine($"Please Enter the number#{i + 1} : ");
+            //        isparsed = int.TryParse(Console.ReadLine(), out arr[i]);
+            //    } while (!isparsed);
+            //}
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //   sum+= arr[i];
+            //}
+            //Console.WriteLine($"sum of array : {sum}");
+
+            #endregion
 
 
         }
