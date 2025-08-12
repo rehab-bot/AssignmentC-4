@@ -1,4 +1,5 @@
-﻿using System.Reflection.Metadata;
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Reflection.Metadata;
 
 namespace AssignmentC_4
 {
@@ -336,29 +337,43 @@ namespace AssignmentC_4
 
 
             #endregion
-
             #region EX14
-            int number, minder, divider, reversed = 0;
-            bool isparsed;
-            do
-            {
-                Console.WriteLine("Please Enter the number : ");
-                isparsed = int.TryParse(Console.ReadLine(), out number);
-            } while (!isparsed);
-            int i = 0;
-            while (number != 0)
-            {
+            //int number, minder, divider, reversed = 0;
+            //bool isparsed;
+            //do
+            //{
+            //    Console.WriteLine("Please Enter the number : ");
+            //    isparsed = int.TryParse(Console.ReadLine(), out number);
+            //} while (!isparsed);
+            //int i = 0;
+            //while (number != 0)
+            //{
 
-                minder = number % 10;
-                divider = number / 10;
+            //    minder = number % 10;
+            //    divider = number / 10;
 
-                reversed = minder + (reversed * 10);
-                number = divider;
-                i++;
-            }
-
+            //    reversed = minder + (reversed * 10);
+            //    number = divider;
+            //    i++;
+            //}
             //  Console.WriteLine($"Reversed integer: {reversed}"); 
             #endregion
+            int[] arr = new int[5];
+            int sum = 0;
+            for (int i = 0; i < arr.Length; i++)
+            {
+                bool isparsed;
+                do
+                {
+                    Console.WriteLine($"Please Enter the number#{i + 1} : ");
+                    isparsed = int.TryParse(Console.ReadLine(), out arr[i]);
+                } while (!isparsed);
+            }
+            for (int i = 0; i < arr.Length; i++)
+            {
+               sum+= arr[i];
+            }
+            Console.WriteLine($"sum of array : {sum}");
 
 
         }
